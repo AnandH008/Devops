@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+
+# Trained model artifacts (regenerate with `python -m control_plane.ai.train`)
+data/models/*.joblib
+
+# eBPF build outputs
+datapath/*.o
+datapath/vmlinux.h
+
+# Captures
+data/*.pcap

@@ -1,0 +1,13 @@
+# Core control/AI plane
+scapy==2.7.0
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+pydantic==2.10.4
+scikit-learn==1.6.0
+numpy==2.2.1
+pandas==2.2.3
+joblib==1.4.2
+
+# Optional: eBPF datapath userspace loader (only needed on Linux hosts with
+# a real N6 interface + libbpf/bcc available). The platform runs fully without it.
+# bcc         ; install via distro package manager, not pip, on most systems
